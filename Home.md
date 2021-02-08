@@ -1,0 +1,1 @@
+Welcome to the Agorae-map21 wiki!
