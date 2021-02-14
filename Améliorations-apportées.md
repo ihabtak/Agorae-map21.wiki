@@ -19,8 +19,12 @@ Tous les noms d’attributs dans Agorae-Map21 comportent en préfixe un nombre q
 
 Icône permettant un lien de retour de toutes les pages Agorae vers la nouvelle "page d'accueil" qui a été spécialement ajoutée pour Map21. Ainsi, les visiteurs peuvent revenir à la «page d'accueil» quand et où ils le souhaitent.
 
-## 4) Renommage de la page anciennement nommée « Accueil » en page ‘Tables ». 
+## 4) Renommage de la page anciennement nommée « Accueil » en page « Tables ». 
 
 Pour ne pas confondre la page d'accueil d'Agorae-Map21 avec la page d'accueil principale, j'ai renommé la page anciennement appelée "Accueil" en page "Tables".
 
 <img width="650px" src='https://imgur.com/grEt7jU.png'></img>
+
+## 5) L'intégration de Disqus pour les commentaires sur une page item. 
+
+<img width="650px" src='https://imgur.com/o3RaRZU.png'></img>
